@@ -10,6 +10,29 @@ The core principle is:
 
 Clinical safety documentation should live close to the software, release history, issues, pull requests, tests, and operational evidence that affect patient safety.
 
+## Files and tiering
+
+Put a `SAFETY.md` file at the root of your repository, then add files as the clinical risk grows. The Clinical Safety Officer (CSO) decides the tier.
+
+| Tier | Typical project | Files |
+|---|---|---|
+| 1 | Low-risk tools, reference apps, decision support with no direct clinical action | `SAFETY.md` only, with the plan, hazard table and safety argument as sections |
+| 2 | Moderate-risk clinical software, tools that inform clinical decisions | `SAFETY.md` + `SAFETY-CASE.md` + `HAZARD-LOG.md`, with the plan as a section or as `SAFETY-PLAN.md` |
+| 3 | High-risk or regulated medical devices, Software as a Medical Device | All four files, including `SAFETY-PLAN.md` |
+
+What each file holds:
+
+- `SAFETY.md` - the front door: product, version, CSO, roles, applicable standards, status, and links to everything else.
+- `SAFETY-CASE.md` - the argument and evidence that the product is acceptably safe for its intended use.
+- `HAZARD-LOG.md` - hazards, controls and risk scores, as YAML plus a readable table, or a link to a labelled issue tracker.
+- `SAFETY-PLAN.md` - the Clinical Risk Management Plan: process, responsibilities, risk scheme and acceptability criteria.
+
+Wherever DCB0129 or DCB0160 applies, the plan, hazard log and safety case are needed at every tier. Tiers only decide how they are split across files.
+
+Larger projects can keep the other files in `safety/` or `docs/safety/`, with root `SAFETY.md` as the front door. Programmes that span several repositories should still give each code repository a root `SAFETY.md` that points to the relevant safety case, hazard log and evidence.
+
+Start from the [`templates/`](./templates/), or let an agent draft them for you ([Getting started with an LLM](#getting-started-with-an-llm)). The full rules are in the [specification](./spec/specification.md).
+
 ## Aim
 
 SAFETY.md is intended to make clinical safety documentation easier to do well, not easier to evade.
@@ -75,32 +98,6 @@ This repository is becoming the canonical working corpus for:
 - SAFETY.md-native templates, schemas, evidence-pack conventions, and agent skills.
 
 Older separate repositories should be treated as historical inputs unless explicitly incorporated here.
-
-## Files and tiering
-
-### Tier 1
-
-For a low-risk project, start with:
-
-- `SAFETY.md` — root safety file with project overview, applicable standard(s), safety strategy, and hazard summary.
-
-### Tier 2
-
-For projects where more formal clinical safety evidence is needed, add:
-
-- `SAFETY-CASE.md` — structured clinical safety case with argument and evidence;
-- `HAZARD-LOG.md` — hazard log in Markdown/structured data, or a link to a managed issue-based hazard log;
-- `SAFETY-PLAN.md` — clinical risk management process, responsibilities, risk scheme and acceptability criteria. Wherever DCB0129 or DCB0160 applies, this plan content is required at every tier; smaller projects may keep it as a section of `SAFETY.md` or `SAFETY-CASE.md`.
-
-### Tier 3
-
-For larger or higher-risk projects, clinical safety documentation may live in a `safety/` or `docs/safety/` folder, with root `SAFETY.md` remaining the front door.
-
-Hazards may become a multi-file or issue-based system, with automation to enforce required metadata, links, status, and review.
-
-### Tier 4
-
-For large programmes, safety documentation may span several repositories. Even then, each code repository should have a root `SAFETY.md` pointing to the relevant safety case, hazard log, assumptions, and evidence.
 
 ## Relationship to DCB0129, DCB0160, ISO 14971, and DUAA2025
 
