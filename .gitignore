@@ -1,2 +1,10 @@
-.private/
-.playwright-mcp/
+# Local-only private workspace
+/.private
+
+# Disposable agent and browser-automation artefacts
+/.playwright-mcp
+/.playwright
+/playwright-report
+/blob-report
+/test-results
+/.claude/settings.local.json
