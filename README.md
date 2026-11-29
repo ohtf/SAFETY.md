@@ -28,6 +28,11 @@ Nothing in this repository is intended to circumvent, dilute, or replace applica
 
 SAFETY.md is an implementation and evidence pattern for doing the required work in a modern software workflow.
 
+## Policy and research
+
+- [Regulate the risk, not the repository](./docs/regulate-the-risk-not-the-repository.md) examines the medical-device health institution exemption, its relationship with DCB0129 and DCB0160, the available incident evidence, and the case for a governed community pathway for reusable open-source medical-device software.
+- [Finding hidden clinical spreadsheet incidents](./docs/foi-clinical-spreadsheet-incidents.md) proposes a reproducible Freedom of Information protocol for testing how often spreadsheets and locally developed calculation tools appear in recorded patient-safety incidents.
+
 ## Getting started with an LLM
 
 **Fastest route:** open your software project in an AI coding agent and ask it to clone this repository, then run the project installer against the currently open project. The installer adds user-invoked skills plus a `.safety-md/` bundle that works even when the agent cannot discover skills.
