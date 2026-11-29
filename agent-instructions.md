@@ -49,7 +49,7 @@ There is no build, test suite, or CI. Before committing:
 ## Publicity
 
 - Owner: Open Health Technology Foundation (repository at `ohtf/SAFETY.md` since November 2026). Follow OHTF's contributing and security policies at [openhealthtechnology.org](https://openhealthtechnology.org/community/).
-- Channels: OHTF's public accounts, amplified by Marcus Baw's personal accounts.
+- Channels: OHTF on [X](https://x.com/ohtfdotorg) and [Bluesky](https://bsky.app/profile/openhealthtech.bsky.social), the [project page](https://openhealthtechnology.org/projects/safety-md/), and the OHTF mailing list on Open Health Hub; amplified by Marcus Baw's personal accounts.
 
 Suggest a post at milestones per [house-style publicity](https://github.com/pacharanero/house-style/blob/main/publicity.md). Never post without approval.
 
