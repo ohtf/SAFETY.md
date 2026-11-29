@@ -1,4 +1,4 @@
-# Safety Case — [PROJECT]
+# Safety Case - [PROJECT]
 
 > Status: draft template. This safety case is not approved until the relevant evidence, review, and CSO sign-off are complete.
 
@@ -24,8 +24,8 @@
 
 | Domain | Standard / framework | Applies? | Evidence location | Owner |
 |---|---|---:|---|---|
-| Clinical risk management — manufacture | DCB0129 | [PENDING] | [PENDING] | [PENDING] |
-| Clinical risk management — deployment/use | DCB0160 | [PENDING] | [PENDING] | [PENDING] |
+| Clinical risk management - manufacture | DCB0129 | [PENDING] | [PENDING] | [PENDING] |
+| Clinical risk management - deployment/use | DCB0160 | [PENDING] | [PENDING] | [PENDING] |
 | Medical-device risk management | ISO 14971 / UK MDR / EU MDR | [PENDING] | [PENDING] | [PENDING] |
 | Health/care information standards | HSC Act 2012 Part 9 as amended / DUAA2025 context | [PENDING] | [PENDING] | [PENDING] |
 | Other | [PENDING] | [PENDING] | [PENDING] | [PENDING] |

@@ -25,7 +25,7 @@ controls:
     description: "[PENDING]"
 ---
 
-# Hazard Log — [PROJECT]
+# Hazard Log - [PROJECT]
 
 > Status: draft template. Starter rows and prompts are not evidence that hazard analysis has happened. Replace them with project-specific hazards, controls, evidence, and review status.
 

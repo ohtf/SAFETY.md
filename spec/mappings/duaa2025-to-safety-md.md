@@ -29,8 +29,8 @@ SAFETY.md should therefore support clinical safety evidence that can sit alongsi
 
 | Domain | Standard / framework | Applies? | Evidence location | Owner |
 |---|---|---:|---|---|
-| Clinical risk management — manufacture | DCB0129 | TBD | `SAFETY-CASE.md` | Manufacturer CSO |
-| Clinical risk management — deployment/use | DCB0160 | TBD | Deployment safety case | Deployer CSO |
+| Clinical risk management - manufacture | DCB0129 | TBD | `SAFETY-CASE.md` | Manufacturer CSO |
+| Clinical risk management - deployment/use | DCB0160 | TBD | Deployment safety case | Deployer CSO |
 | Health/care information standards | HSC Act 2012 Part 9 as amended | TBD | Evidence pack | Responsible owner |
 | Interoperability | TBD | TBD | TBD | Technical owner |
 | Information security | TBD | TBD | TBD | Security owner |

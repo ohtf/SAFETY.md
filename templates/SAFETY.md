@@ -1,4 +1,4 @@
-# Clinical Safety — [PROJECT]
+# Clinical Safety - [PROJECT]
 
 > Status: draft template. This file is intended to support evidence of clinical safety work. It is not, by itself, a claim of compliance, approval, or safety.
 
@@ -9,7 +9,7 @@
 | Spec Version | 2.0.0-draft.2 |
 | Product | [PENDING] |
 | Version | [PENDING: product version / configuration item] |
-| Standard | [PENDING: DCB0129 / DCB0160 / both / none — if none, give the reason in the summary] |
+| Standard | [PENDING: DCB0129 / DCB0160 / both / none - if none, give the reason in the summary] |
 | Clinical Safety Officer | [PENDING: name and professional registration] |
 | Organisation | [PENDING: Manufacturer for DCB0129 work; Health Organisation for DCB0160 work] |
 | Role | [PENDING: manufacturer / supplier / deployer / operator / maintainer / relevant-it-provider / other] |
@@ -26,7 +26,7 @@
 | Intended use | [PENDING] |
 | Excluded use | [PENDING] |
 | Clinical context | [PENDING] |
-| Tier | [PENDING: CSO decision — 1 / 2 / 3] |
+| Tier | [PENDING: CSO decision - 1 / 2 / 3] |
 
 ## Role declaration
 
@@ -43,8 +43,8 @@
 
 | Domain | Standard / framework | Applies? | Evidence location | Owner |
 |---|---|---:|---|---|
-| Clinical risk management — manufacture | DCB0129 | [PENDING] | [SAFETY-CASE.md](./SAFETY-CASE.md) | Manufacturer CSO |
-| Clinical risk management — deployment/use | DCB0160 | [PENDING] | [SAFETY-CASE.md](./SAFETY-CASE.md) or deployment safety case | Deployer CSO |
+| Clinical risk management - manufacture | DCB0129 | [PENDING] | [SAFETY-CASE.md](./SAFETY-CASE.md) | Manufacturer CSO |
+| Clinical risk management - deployment/use | DCB0160 | [PENDING] | [SAFETY-CASE.md](./SAFETY-CASE.md) or deployment safety case | Deployer CSO |
 | Medical-device risk management | ISO 14971 / UK MDR / EU MDR | [PENDING] | MDR/ISO risk-management evidence | Regulatory owner |
 | Health/care information standards | HSC Act 2012 Part 9 as amended / DUAA2025 context | [PENDING] | Evidence pack | Responsible owner |
 | Interoperability | [PENDING] | [PENDING] | [PENDING] | Technical owner |
@@ -55,7 +55,7 @@
 
 - [Safety case](./SAFETY-CASE.md)
 - [Hazard log](./HAZARD-LOG.md)
-- [Clinical risk management plan](./SAFETY-PLAN.md) — required wherever DCB0129 or DCB0160 applies; may be a `Clinical Risk Management Plan` section of this file or `SAFETY-CASE.md` at Tiers 1–2
+- [Clinical risk management plan](./SAFETY-PLAN.md) - required wherever DCB0129 or DCB0160 applies; may be a `Clinical Risk Management Plan` section of this file or `SAFETY-CASE.md` at Tiers 1–2
 
 ## Current safety position
 

@@ -27,7 +27,7 @@ Completed first-pass foundations:
 - executable user-invoked SAFETY.md skills added under `.agents/skills/`;
 - skill discovery metadata and project/global installers added: `skills.json`, `scripts/install-skills.sh`, and `scripts/embed-in-project.*`.
 
-## Stage 1 — stabilise source corpus
+## Stage 1 - stabilise source corpus
 
 Goal: make the upstream reference corpus trustworthy enough to build templates and skills against.
 
@@ -41,7 +41,7 @@ Goal: make the upstream reference corpus trustworthy enough to build templates a
 - [x] **R8** - Decide whether spreadsheet templates should be rendered as CSV/Markdown tables or retained as binaries plus summaries.
 - [ ] **R9** - Keep historical source attribution distinct from current publisher/current-owner wording, especially NHS Digital/NHS England/DHSC transition language.
 
-## Stage 2 — tighten SAFETY.md specification
+## Stage 2 - tighten SAFETY.md specification
 
 Goal: turn `spec/specification.md` into a coherent draft that is internally consistent and ready for external review.
 
@@ -60,7 +60,7 @@ Goal: turn `spec/specification.md` into a coherent draft that is internally cons
 - [x] **R22** - Decide whether `relevant IT provider` status is required, optional, or conditional in core `SAFETY.md`.
 - [x] **R23** - Decide whether `Applicable standards and assurance domains` belongs in the core spec or only higher-tier templates.
 
-## Stage 3 — build modern SAFETY.md templates
+## Stage 3 - build modern SAFETY.md templates
 
 Goal: produce usable, low-friction templates from this repo’s current source corpus, not from legacy accumulated templates.
 
@@ -77,7 +77,7 @@ Goal: produce usable, low-friction templates from this repo’s current source c
 - [x] **R34** - Preserve useful starter-hazard patterns while making clear they are prompts, not completed analysis.
 - [ ] **R35** - Remove accidental RCPCH, Digital Growth Charts, Turva, Baw Medical, NHSX, or obsolete NHS Digital present-tense hangovers unless deliberately retained as provenance.
 
-## Stage 4 — test and grow the skills
+## Stage 4 - test and grow the skills
 
 Goal: prove the user-invoked skills on real repositories and improve them based on observed gotchas.
 
@@ -91,7 +91,7 @@ Goal: prove the user-invoked skills on real repositories and improve them based 
 - [ ] **R43** - Validate that user-invoked behaviour works as intended and skills do not auto-fire.
 - [ ] **R44** - Test global install from this repo into `~/.agents/skills/`.
 
-## Stage 5 — distribution and packaging
+## Stage 5 - distribution and packaging
 
 Goal: make SAFETY.md installable and useful across agent harnesses without duplicating skill logic by hand.
 
@@ -105,7 +105,7 @@ Goal: make SAFETY.md installable and useful across agent harnesses without dupli
 - [ ] **R52** - Test project bootstrap on macOS/Linux, Windows PowerShell, and at least one agent without native skill discovery.
 - [ ] **R53** - Consider a `dist/` layout only once the canonical skill behaviour is stable.
 
-## Stage 6 — licensing and release readiness
+## Stage 6 - licensing and release readiness
 
 Goal: make the repository safe and clear for public reuse.
 
@@ -120,7 +120,7 @@ Goal: make the repository safe and clear for public reuse.
   - [ ] **R62** - template/schema version.
 - [ ] **R63** - Prepare an initial tagged release once Stage 1–4 have enough review evidence.
 
-## Stage 7 — research: QMS and the path to medical-device regulation
+## Stage 7 - research: QMS and the path to medical-device regulation
 
 Goal: understand what a SAFETY.md user would need beyond DCB0129/DCB0160 if they go on to place software on the market as a medical device under UK MDR / EU MDR, and how SAFETY.md can make that step easier without claiming to replace a quality management system (QMS). Prompted by a webinar on QMS setups, including GitHub-based ones.
 

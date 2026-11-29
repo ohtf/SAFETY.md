@@ -2,7 +2,7 @@
 
 Planned skill names use the `safety-md-*` prefix for consistency and discoverability.
 
-## Phase 1 — core clinical safety lifecycle
+## Phase 1 - core clinical safety lifecycle
 
 ### `safety-md-csmf`
 
@@ -105,7 +105,7 @@ Planned skill names use the `safety-md-*` prefix for consistency and discoverabi
 
 ---
 
-## Phase 2 — leading-edge assurance checks
+## Phase 2 - leading-edge assurance checks
 
 ### `safety-md-duaa2025-check`
 
@@ -169,7 +169,7 @@ This is not a full DTAC generator. ArcKit already covers broad DTAC. SAFETY.md s
 
 ---
 
-## Phase 3 — migration and maintenance
+## Phase 3 - migration and maintenance
 
 ### `safety-md-template-modernise`
 

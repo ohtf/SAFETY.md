@@ -40,8 +40,8 @@ Use this shape:
 ```markdown
 | Domain | Standard / framework | Applies? | Evidence location | Owner |
 |---|---|---:|---|---|
-| Clinical risk management — manufacture | DCB0129 | TBD | `SAFETY-CASE.md` | Manufacturer CSO |
-| Clinical risk management — deployment/use | DCB0160 | TBD | Deployment safety case | Deployer CSO |
+| Clinical risk management - manufacture | DCB0129 | TBD | `SAFETY-CASE.md` | Manufacturer CSO |
+| Clinical risk management - deployment/use | DCB0160 | TBD | Deployment safety case | Deployer CSO |
 | Health/care information standards | HSC Act 2012 Part 9 as amended by DUAA2025 | TBD | Evidence pack | Responsible owner |
 | Medical device regulation | UK MDR / EU MDR | TBD | MDR assessment | Regulatory owner |
 | Information security | DSPT / ISO 27001 / Cyber Essentials / other | TBD | Security evidence | Security owner |

@@ -41,8 +41,8 @@ This product's clinical risk management is intended to meet [DCB0129](https://di
 
 | Domain | Standard / framework | Applies? | Evidence location | Owner |
 |---|---|---:|---|---|
-| Clinical risk management — manufacture | DCB0129 | [Yes/No] | [Safety Case](./SAFETY-CASE.md) | Manufacturer CSO |
-| Clinical risk management — deployment/use | DCB0160 | [Yes/No] | [Deployment safety case] | Deployer CSO |
+| Clinical risk management - manufacture | DCB0129 | [Yes/No] | [Safety Case](./SAFETY-CASE.md) | Manufacturer CSO |
+| Clinical risk management - deployment/use | DCB0160 | [Yes/No] | [Deployment safety case] | Deployer CSO |
 | Medical-device risk management | ISO 14971 / UK MDR / EU MDR | [Yes/No/TBD] | [MDR/ISO evidence] | Regulatory owner |
 | Health/care information standards | HSC Act 2012 Part 9 as amended | [Yes/No/TBD] | [Evidence pack] | Responsible owner |
 

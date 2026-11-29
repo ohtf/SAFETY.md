@@ -1,4 +1,4 @@
-# CSO briefing — Data (Use and Access) Act 2025 and health IT standards
+# CSO briefing - Data (Use and Access) Act 2025 and health IT standards
 
 > Working note, not legal advice. Source material accessed 2026-07-03.
 
@@ -10,7 +10,7 @@ It translates the parts of the Data (Use and Access) Act 2025 most likely to mat
 
 ## One-line summary
 
-The Act strengthens the legal machinery around health and adult social care information standards, making it clearer that standards can apply directly to health IT, software, code, IT services, interoperability, information access, and security — and that relevant IT providers may be asked to evidence compliance.
+The Act strengthens the legal machinery around health and adult social care information standards, making it clearer that standards can apply directly to health IT, software, code, IT services, interoperability, information access, and security - and that relevant IT providers may be asked to evidence compliance.
 
 ## What a CSO needs to know
 
@@ -174,8 +174,8 @@ Consider adding an `Applicable standards and assurance domains` section:
 
 | Domain | Standard / framework | Applies? | Evidence location | Owner |
 |---|---|---:|---|---|
-| Clinical risk management — manufacture | DCB0129 | Yes | `SAFETY-CASE.md` | Manufacturer CSO |
-| Clinical risk management — deployment/use | DCB0160 | TBD | Local deployment safety case | Deploying organisation CSO |
+| Clinical risk management - manufacture | DCB0129 | Yes | `SAFETY-CASE.md` | Manufacturer CSO |
+| Clinical risk management - deployment/use | DCB0160 | TBD | Local deployment safety case | Deploying organisation CSO |
 | Interoperability | [standard/profile] | TBD | [link] | [owner] |
 | Information security | [standard/framework] | TBD | [link] | [owner] |
 | Data protection / secondary use | UK GDPR / DPA 2018 / DUA Act context | TBD | DPIA / IG assessment | IG lead |

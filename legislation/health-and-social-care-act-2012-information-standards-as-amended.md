@@ -1,4 +1,4 @@
-# Health and Social Care Act 2012 information standards — practical reconstruction after the Data (Use and Access) Act 2025
+# Health and Social Care Act 2012 information standards - practical reconstruction after the Data (Use and Access) Act 2025
 
 > Working note, not legal advice. Source material accessed 2026-07-03.
 
@@ -12,9 +12,9 @@ This note reconstructs the practical effect of the parts most relevant to SAFETY
 
 | Source | URL |
 |---|---|
-| Data (Use and Access) Act 2025, c. 18 — contents | https://www.legislation.gov.uk/ukpga/2025/18/contents/enacted |
-| Section 121 — Information standards for health and adult social care in England | https://www.legislation.gov.uk/ukpga/2025/18/section/121/enacted |
-| Schedule 15 — Information standards for health and adult social care in England | https://www.legislation.gov.uk/ukpga/2025/18/schedule/15/enacted |
+| Data (Use and Access) Act 2025, c. 18 - contents | https://www.legislation.gov.uk/ukpga/2025/18/contents/enacted |
+| Section 121 - Information standards for health and adult social care in England | https://www.legislation.gov.uk/ukpga/2025/18/section/121/enacted |
+| Schedule 15 - Information standards for health and adult social care in England | https://www.legislation.gov.uk/ukpga/2025/18/schedule/15/enacted |
 | Parliament Bill page | https://bills.parliament.uk/bills/3825 |
 
 ## Short version

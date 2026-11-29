@@ -11,7 +11,7 @@ Changes between draft revisions are recorded in [`CHANGELOG.md`](./CHANGELOG.md)
 
 ## Overview
 
-SAFETY.md defines a lightweight, convention-driven standard for clinical safety documentation in digital health projects. It is designed to integrate naturally into existing software development workflows — specifically Git-based version control and GitHub — without requiring separate toolchains, build systems, or documentation platforms.
+SAFETY.md defines a lightweight, convention-driven standard for clinical safety documentation in digital health projects. It is designed to integrate naturally into existing software development workflows - specifically Git-based version control and GitHub - without requiring separate toolchains, build systems, or documentation platforms.
 
 Terms used in this specification should be read alongside the project [`GLOSSARY.md`](../GLOSSARY.md). Where DCB0129, DCB0160, legislation, or another upstream source defines a term, that upstream source remains authoritative.
 
@@ -27,8 +27,8 @@ This is the same pattern established by `README.md`, `LICENSE`, `CONTRIBUTING.md
 
 Existing approaches to clinical safety documentation (e.g. NHS DCB0129/DCB0160 Word document templates, or complex MkDocs/Docker-based systems) impose a high ceremony burden on development teams. This has two failure modes:
 
-1. **Adoption failure** — teams skip or minimise safety documentation because the tooling overhead is disproportionate to the size of the project.
-2. **Safety theatre** — teams complete documents perfunctorily to satisfy a compliance process, without genuinely integrating safety thinking into development.
+1. **Adoption failure** - teams skip or minimise safety documentation because the tooling overhead is disproportionate to the size of the project.
+2. **Safety theatre** - teams complete documents perfunctorily to satisfy a compliance process, without genuinely integrating safety thinking into development.
 
 SAFETY.md v2 aims to make *doing clinical safety well* the path of least resistance, by meeting developers where they already work.
 
@@ -42,7 +42,7 @@ It is not intended to circumvent, dilute, or replace applicable regulations, inf
 - **Zero external dependencies.** No frameworks, build steps, or separate documentation platforms required. Just Git and files, and whatever Git hosting platform you use (GitHub, GitLab, Bitbucket, etc).
 - **Human-readable and machine-readable.** Files are readable by GitHub users without any tooling, and structured to be parseable by automated tools.
 - **Opinionated but tiered.** A small product can satisfy the standard with one file. A complex regulated system uses the full file set.
-- **Compatible with existing standards.** SAFETY.md does not replace DCB0129 or DCB0160 — it provides a modern, developer-friendly implementation and evidence pattern that may support compliance with them.
+- **Compatible with existing standards.** SAFETY.md does not replace DCB0129 or DCB0160 - it provides a modern, developer-friendly implementation and evidence pattern that may support compliance with them.
 - **Safety close to code.** Safety evidence should be traceable to the code, configuration, release, issue, pull request, test, incident, or operational evidence that supports it.
 - **No unsupported compliance claims.** A project is not compliant merely because it contains a `SAFETY.md` file or uses a template. Compliance claims require completed safety work, appropriate evidence, review, and sign-off.
 
@@ -62,7 +62,7 @@ Where a manufacturer file set and a deployer file set share a folder, tools may 
 
 ### `SAFETY.md` *(required)*
 
-The root anchor document. The front door to your clinical safety documentation — analogous to `README.md` for safety. It should be short (one to two pages) and link to the other SAFETY.md files.
+The root anchor document. The front door to your clinical safety documentation - analogous to `README.md` for safety. It should be short (one to two pages) and link to the other SAFETY.md files.
 
 **Required fields:**
 
@@ -89,7 +89,7 @@ The root anchor document. The front door to your clinical safety documentation �
 **Example:**
 
 ```markdown
-# Clinical Safety — My Health App
+# Clinical Safety - My Health App
 
 | Field | Value |
 |---|---|
@@ -107,7 +107,7 @@ The root anchor document. The front door to your clinical safety documentation �
 
 ## Summary
 
-[Brief narrative — what the product does, intended clinical context, summary of safety approach.]
+[Brief narrative - what the product does, intended clinical context, summary of safety approach.]
 
 ## Documents
 
@@ -126,8 +126,8 @@ The root anchor document. The front door to your clinical safety documentation �
 
 | Domain | Standard / framework | Applies? | Evidence location | Owner |
 |---|---|---:|---|---|
-| Clinical risk management — manufacture | DCB0129 | Yes | [Safety Case](./SAFETY-CASE.md) | Manufacturer CSO |
-| Clinical risk management — deployment/use | DCB0160 | No | N/A | N/A |
+| Clinical risk management - manufacture | DCB0129 | Yes | [Safety Case](./SAFETY-CASE.md) | Manufacturer CSO |
+| Clinical risk management - deployment/use | DCB0160 | No | N/A | N/A |
 | Medical-device risk management | ISO 14971 / UK MDR / EU MDR | TBD | MDR/ISO risk-management evidence | Regulatory owner |
 | Health/care information standards | HSC Act 2012 Part 9 as amended | TBD | Evidence pack | Responsible owner |
 ```
@@ -142,14 +142,14 @@ DCB0129 distinguishes the Clinical Safety Case, which is maintained throughout t
 
 **Recommended sections:**
 
-1. **Intended Use** — what the product does and doesn't do; intended user population; clinical context.
-2. **Scope** — what is in scope for this safety case; explicit exclusions.
-3. **Risk Scheme** — the severity, likelihood, risk-matrix and acceptability scheme used, or a link to where the Clinical Risk Management Plan defines it. DTAC form version 2.0 (question C1.2.4) asks the manufacturer to declare this scheme in the Clinical Safety Case Report.
-4. **Safety Argument** — structured argument that the product is acceptably safe. Reference specific hazards (by ID) from the Hazard Log.
-5. **Evidence** — links to testing, clinical validation, usability studies, code changes, pull requests, incidents, deployment evidence, or other evidence supporting the safety argument.
-6. **Residual Risk** — summary of accepted residual risk, with justification, and any related operational constraints or limitations.
-7. **Transferred Risks and Outstanding Issues** — hazards and risk-control measures that the deploying organisation or users must address, and outstanding test issues or defects that may affect clinical safety.
-8. **CSO Sign-off** — name, credentials, date, and explicit statement of approval.
+1. **Intended Use** - what the product does and doesn't do; intended user population; clinical context.
+2. **Scope** - what is in scope for this safety case; explicit exclusions.
+3. **Risk Scheme** - the severity, likelihood, risk-matrix and acceptability scheme used, or a link to where the Clinical Risk Management Plan defines it. DTAC form version 2.0 (question C1.2.4) asks the manufacturer to declare this scheme in the Clinical Safety Case Report.
+4. **Safety Argument** - structured argument that the product is acceptably safe. Reference specific hazards (by ID) from the Hazard Log.
+5. **Evidence** - links to testing, clinical validation, usability studies, code changes, pull requests, incidents, deployment evidence, or other evidence supporting the safety argument.
+6. **Residual Risk** - summary of accepted residual risk, with justification, and any related operational constraints or limitations.
+7. **Transferred Risks and Outstanding Issues** - hazards and risk-control measures that the deploying organisation or users must address, and outstanding test issues or defects that may affect clinical safety.
+8. **CSO Sign-off** - name, credentials, date, and explicit statement of approval.
 
 ---
 
@@ -245,7 +245,7 @@ Hazard IDs take the form `H` followed by a number (`H001`) and control IDs `C` f
 
 ### `SAFETY-PLAN.md` *(Clinical Risk Management Plan)*
 
-The Clinical Risk Management Plan. Documents the *process* by which clinical risk is managed — who is responsible, how hazards are identified, the risk scheme and acceptability criteria, how reviews are conducted, how changes trigger re-assessment, and how evidence is maintained.
+The Clinical Risk Management Plan. Documents the *process* by which clinical risk is managed - who is responsible, how hazards are identified, the risk scheme and acceptability criteria, how reviews are conducted, how changes trigger re-assessment, and how evidence is maintained.
 
 Wherever DCB0129 or DCB0160 applies, a Clinical Risk Management Plan is required, whatever the tier. It must be produced at the start of the project, include risk acceptability criteria, be approved by a CSO, and be maintained for the life of the system (requirements 3.2.1–3.2.4 in both standards). Its extent should be commensurate with the scale, complexity and clinical risk of the system.
 
@@ -276,25 +276,25 @@ Where neither DCB0129 nor DCB0160 applies, record `standard: none` and the reaso
 For teams using GitHub Issues as the hazard log, SAFETY.md defines a standard label schema. The names below assume the `dcb0129-ig-example` risk scheme; a project using its own scheme should use its own category names with the same numbering direction (higher means more), and declare the scheme in `HAZARD-LOG.md`.
 
 **Severity:**
-- `severity:1` — Minor
-- `severity:2` — Significant
-- `severity:3` — Considerable
-- `severity:4` — Major
-- `severity:5` — Catastrophic
+- `severity:1` - Minor
+- `severity:2` - Significant
+- `severity:3` - Considerable
+- `severity:4` - Major
+- `severity:5` - Catastrophic
 
 **Likelihood:**
-- `likelihood:1` — Very low
-- `likelihood:2` — Low
-- `likelihood:3` — Medium
-- `likelihood:4` — High
-- `likelihood:5` — Very high
+- `likelihood:1` - Very low
+- `likelihood:2` - Low
+- `likelihood:3` - Medium
+- `likelihood:4` - High
+- `likelihood:5` - Very high
 
 **Risk class:**
-- `risk:1` — Acceptable, no further action required
-- `risk:2` — Acceptable where further reduction is impractical or its cost outweighs the benefit
-- `risk:3` — Undesirable
-- `risk:4` — Unacceptable
-- `risk:5` — Unacceptable
+- `risk:1` - Acceptable, no further action required
+- `risk:2` - Acceptable where further reduction is impractical or its cost outweighs the benefit
+- `risk:3` - Undesirable
+- `risk:4` - Unacceptable
+- `risk:5` - Unacceptable
 
 **Status:**
 - `hazard:open`
@@ -306,7 +306,7 @@ For teams using GitHub Issues as the hazard log, SAFETY.md defines a standard la
 
 ## Relationship to DCB0129 / DCB0160
 
-SAFETY.md does not replace these NHS standards — it provides a modern implementation and evidence pattern for them. Manufacturer/supplier-side responsibilities under DCB0129 should be distinguished from deployment/use-side responsibilities under DCB0160.
+SAFETY.md does not replace these NHS standards - it provides a modern implementation and evidence pattern for them. Manufacturer/supplier-side responsibilities under DCB0129 should be distinguished from deployment/use-side responsibilities under DCB0160.
 
 Supplier/manufacturer DCB0129 evidence is an input to deployer DCB0160 work, not a replacement for it. DCB0160 requires the Health Organisation, in procurement, to ensure that the Manufacturer and the Health IT System comply with DCB0129 (requirement 2.5.1). Deploying organisations should be able to record whether they have requested and reviewed supplier DCB0129 Clinical Safety Case Report material, transferred risk-control measures, residual risks, assumptions, known issues, and release/configuration-specific evidence.
 

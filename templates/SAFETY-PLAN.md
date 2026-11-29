@@ -1,4 +1,4 @@
-# Clinical Risk Management Plan — [PROJECT]
+# Clinical Risk Management Plan - [PROJECT]
 
 > Status: draft template. A Clinical Risk Management Plan is required wherever DCB0129 or DCB0160 applies: produced at the start of the project, including risk acceptability criteria, approved by a CSO, and maintained for the life of the system (requirements 3.2.1–3.2.4). At Tiers 1–2 it may be a `Clinical Risk Management Plan` section of `SAFETY.md` or `SAFETY-CASE.md` instead of this separate file. This plan is not approved until CSO approval is recorded below.
 

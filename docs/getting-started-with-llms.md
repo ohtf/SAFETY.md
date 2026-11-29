@@ -13,8 +13,8 @@ The short version is:
 
 You will be dealing with two separate repositories/folders:
 
-- **The SAFETY.md toolkit repository** — this repository, downloaded from <https://github.com/pacharanero/SAFETY.md>. It contains the standards, templates, source material, and skills.
-- **Your software project repository** — the actual product or service whose clinical safety documentation you want to create.
+- **The SAFETY.md toolkit repository** - this repository, downloaded from <https://github.com/pacharanero/SAFETY.md>. It contains the standards, templates, source material, and skills.
+- **Your software project repository** - the actual product or service whose clinical safety documentation you want to create.
 
 Do not create your product's safety case inside the SAFETY.md toolkit repository. Install the toolkit into the software project, then let the LLM create `SAFETY.md`, `SAFETY-CASE.md`, `HAZARD-LOG.md`, and any other required evidence in the software project.
 
@@ -65,7 +65,7 @@ If you do not know the path, open the project in your coding tool and ask: **“
 
 ### Step 2: download the SAFETY.md toolkit
 
-#### Option A — clone with Git
+#### Option A - clone with Git
 
 Open Terminal on macOS/Linux, Git Bash on Windows, or a terminal inside your coding tool. Run:
 
@@ -78,7 +78,7 @@ cd SAFETY.md
 
 If `git` is not installed, either install [Git](https://git-scm.com/downloads) or use Option B.
 
-#### Option B — download a ZIP without Git
+#### Option B - download a ZIP without Git
 
 1. Visit <https://github.com/pacharanero/SAFETY.md>.
 2. Select **Code**.
