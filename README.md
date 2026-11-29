@@ -40,7 +40,7 @@ Start from the [`templates/`](./templates/), or let an agent draft them for you 
 **Fastest route:** open your software project in an AI coding agent and ask it to clone this repository, then run the project installer against the currently open project. The installer adds user-invoked skills plus a `.safety-md/` bundle that works even when the agent cannot discover skills.
 
 ```sh
-git clone https://github.com/pacharanero/SAFETY.md.git
+git clone https://github.com/ohtf/SAFETY.md.git
 cd SAFETY.md
 sh scripts/embed-in-project.sh --project "/absolute/path/to/your/project"
 ```
@@ -135,7 +135,7 @@ For personal skills available across projects, use `scripts/install-skills.sh --
 
 ## Contributing
 
-Open an issue to discuss proposed changes before sending a pull request. Changes to required fields or tiering should be discussed with the clinical safety community first.
+SAFETY.md is an [Open Health Technology Foundation](https://openhealthtechnology.org) project and follows the [OHTF contributing guide](https://github.com/ohtf/.github/blob/main/CONTRIBUTING.md): sign off your commits under the [Developer Certificate of Origin](https://openhealthtechnology.org/community/dco/) (`git commit -s`), and never include real patient data. Open an issue to discuss proposed changes before sending a pull request. Changes to required fields or tiering should be discussed with the clinical safety community first.
 
 ## Licence
 

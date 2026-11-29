@@ -121,7 +121,7 @@ EOF
 cat > "$toolkit/README.md" <<'EOF'
 # Installed SAFETY.md toolkit
 
-Canonical source: https://github.com/pacharanero/SAFETY.md
+Canonical source: https://github.com/ohtf/SAFETY.md
 
 Start with [`START-HERE.md`](./START-HERE.md).
 

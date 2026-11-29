@@ -113,7 +113,7 @@ Goal: make the repository safe and clear for public reuse.
 - [x] **R55** - Clarify that original SAFETY.md authored material is CC-BY-SA-4.0 International unless otherwise stated.
 - [x] **R56** - Confirm commercial reuse wording and attribution requirements.
 - [~] **R57** - Add SPDX-style licence markers or frontmatter where practical. (`REUSE.toml` covers original material; upstream files wait on R3, R4 and R56.)
-- [ ] **R70** - Transfer the repository to the Open Health Technology Foundation: update repository URLs in docs, scripts, `SECURITY.md` and `REUSE.toml`, adopt OHTF's DCO and security policies, and tell downstream users such as ArcKit.
+- [~] **R70** - Transfer the repository to the Open Health Technology Foundation: update repository URLs in docs, scripts, `SECURITY.md` and `REUSE.toml`, adopt OHTF's DCO and security policies, and tell downstream users such as ArcKit. (Transferred to `ohtf/SAFETY.md` and URLs and policies updated, November 2026. Still to do: list SAFETY.md as a Foundation Project on the OHTF website and org profile, update links in `pacharanero/house-style`, and tell ArcKit.)
 - [x] **R71** - Decide whether the installer scripts in `scripts/` should carry a software licence rather than CC-BY-SA-4.0, which Creative Commons does not recommend for software. (Decided: MIT, with SPDX headers in each script.)
 - [ ] **R58** - Add repository-level versioning for:
   - [ ] **R59** - SAFETY.md specification version;

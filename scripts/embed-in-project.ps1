@@ -61,7 +61,7 @@ Copy-Item -Path (Join-Path $RepoRoot "templates/*.md") -Destination (Join-Path $
 
 This directory is installed support material for the neighbouring `safety-md-*` skills.
 
-Canonical source: https://github.com/pacharanero/SAFETY.md
+Canonical source: https://github.com/ohtf/SAFETY.md
 
 Do not use the presence of these files as evidence of compliance. Generated clinical safety documentation still requires project-specific evidence, review, and appropriate CSO sign-off.
 '@ | Set-Content -LiteralPath (Join-Path $SharedTarget "README.md") -Encoding UTF8
@@ -106,7 +106,7 @@ The generated files begin the safety work. They do not prove compliance or repla
 @'
 # Installed SAFETY.md toolkit
 
-Canonical source: https://github.com/pacharanero/SAFETY.md
+Canonical source: https://github.com/ohtf/SAFETY.md
 
 Start with [`START-HERE.md`](./START-HERE.md).
 

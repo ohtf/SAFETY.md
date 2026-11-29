@@ -1,6 +1,6 @@
 version = 1
 SPDX-PackageName = "SAFETY.md"
-SPDX-PackageDownloadLocation = "https://github.com/pacharanero/SAFETY.md"
+SPDX-PackageDownloadLocation = "https://github.com/ohtf/SAFETY.md"
 
 # Original SAFETY.md material. Upstream source files in resources/ and their
 # renderings in upstream/ keep their own terms and are deliberately not

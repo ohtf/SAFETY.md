@@ -26,4 +26,4 @@ Other changes:
 
 ## 2.0.0-draft.1
 
-The specification as at commit [`af40549`](https://github.com/pacharanero/SAFETY.md/blob/af405498/spec/specification.md) (22 July 2026), labelled `2.0.0-draft` at the time. Compared with the initial draft (`spec.md` at the repository root, 31 March 2026), it added the required fields `role` and `applicable-standards` and redefined `organisation` as the organisation responsible for the safety file (commit `cbfc016`, 4 July 2026), then moved to `spec/specification.md` (commit `86fbd7e`, 5 July 2026).
+The specification as at commit [`af40549`](https://github.com/ohtf/SAFETY.md/blob/af405498/spec/specification.md) (22 July 2026), labelled `2.0.0-draft` at the time. Compared with the initial draft (`spec.md` at the repository root, 31 March 2026), it added the required fields `role` and `applicable-standards` and redefined `organisation` as the organisation responsible for the safety file (commit `cbfc016`, 4 July 2026), then moved to `spec/specification.md` (commit `86fbd7e`, 5 July 2026).

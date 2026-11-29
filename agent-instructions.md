@@ -34,6 +34,7 @@ There is no build, test suite, or CI. Before committing:
 
 ## Git workflow
 
+- Sign off every commit under the Developer Certificate of Origin (`git commit -s`), as OHTF requires.
 - Commit each validated coherent parcel directly to `main` using conventional commits (`docs:`, `feat(spec):`, `fix(templates):`, `chore:`). Commits before November 2026 used plain imperative subjects.
 - Push only when the user asks.
 - Use a descriptive branch and PR when the user wants to review a change first, such as a specification change for CSO review. PR descriptions open with a two-or-three-line summary and fold the rest into `<details><summary>`.
@@ -47,8 +48,8 @@ There is no build, test suite, or CI. Before committing:
 
 ## Publicity
 
-- Owner: Marcus Baw. The repository is due to transfer to the Open Health Technology Foundation (OHTF); after that, follow OHTF's contribution (DCO sign-off) and security policies at [openhealthtechnology.org](https://openhealthtechnology.org).
-- Channels: OHTF's public accounts once transferred, amplified by Marcus Baw's personal accounts.
+- Owner: Open Health Technology Foundation (repository at `ohtf/SAFETY.md` since November 2026). Follow OHTF's contributing and security policies at [openhealthtechnology.org](https://openhealthtechnology.org/community/).
+- Channels: OHTF's public accounts, amplified by Marcus Baw's personal accounts.
 
 Suggest a post at milestones per [house-style publicity](https://github.com/pacharanero/house-style/blob/main/publicity.md). Never post without approval.
 

@@ -141,7 +141,7 @@ cat > "$shared/README.md" <<'EOF'
 
 This directory is installed support material for the neighbouring `safety-md-*` skills.
 
-Canonical source: https://github.com/pacharanero/SAFETY.md
+Canonical source: https://github.com/ohtf/SAFETY.md
 
 Do not use the presence of these files as evidence of compliance. Generated clinical safety documentation still requires project-specific evidence, review, and appropriate CSO sign-off.
 EOF

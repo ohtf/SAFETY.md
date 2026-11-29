@@ -13,7 +13,7 @@ The short version is:
 
 You will be dealing with two separate repositories/folders:
 
-- **The SAFETY.md toolkit repository** - this repository, downloaded from <https://github.com/pacharanero/SAFETY.md>. It contains the standards, templates, source material, and skills.
+- **The SAFETY.md toolkit repository** - this repository, downloaded from <https://github.com/ohtf/SAFETY.md>. It contains the standards, templates, source material, and skills.
 - **Your software project repository** - the actual product or service whose clinical safety documentation you want to create.
 
 Do not create your product's safety case inside the SAFETY.md toolkit repository. Install the toolkit into the software project, then let the LLM create `SAFETY.md`, `SAFETY-CASE.md`, `HAZARD-LOG.md`, and any other required evidence in the software project.
@@ -34,7 +34,7 @@ Open your software project in the coding agent. Paste this exact prompt:
 Set up the SAFETY.md toolkit in this project, but do not generate any clinical safety documentation yet.
 
 Please:
-1. Clone https://github.com/pacharanero/SAFETY.md.git into a separate temporary or tools folder, not inside this project's source tree.
+1. Clone https://github.com/ohtf/SAFETY.md.git into a separate temporary or tools folder, not inside this project's source tree.
 2. From that clone, run the appropriate project bootstrap script against the currently open project:
    - macOS/Linux/Git Bash: sh scripts/embed-in-project.sh --project "<absolute path to this project>"
    - Windows PowerShell: scripts/embed-in-project.ps1 -Project "<absolute path to this project>"
@@ -70,7 +70,7 @@ If you do not know the path, open the project in your coding tool and ask: **“
 Open Terminal on macOS/Linux, Git Bash on Windows, or a terminal inside your coding tool. Run:
 
 ```sh
-git clone https://github.com/pacharanero/SAFETY.md.git
+git clone https://github.com/ohtf/SAFETY.md.git
 cd SAFETY.md
 ```
 
@@ -80,7 +80,7 @@ If `git` is not installed, either install [Git](https://git-scm.com/downloads) o
 
 #### Option B - download a ZIP without Git
 
-1. Visit <https://github.com/pacharanero/SAFETY.md>.
+1. Visit <https://github.com/ohtf/SAFETY.md>.
 2. Select **Code**.
 3. Select **Download ZIP**.
 4. Extract/unzip the downloaded file.
