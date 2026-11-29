@@ -1,0 +1,33 @@
+version = 1
+SPDX-PackageName = "SAFETY.md"
+SPDX-PackageDownloadLocation = "https://github.com/pacharanero/SAFETY.md"
+
+# Original SAFETY.md material. Upstream source files in resources/ and their
+# renderings in upstream/ keep their own terms and are deliberately not
+# annotated here until their licences are confirmed (roadmap R3, R4, R56).
+[[annotations]]
+path = [
+  "*.md",
+  ".gitignore",
+  ".editorconfig",
+  "REUSE.toml",
+  "skills.json",
+  ".agents/**",
+  "docs/**",
+  "examples/**",
+  "legislation/**",
+  "scripts/**",
+  "spec/**",
+  "templates/**",
+  "resources/*/manifest.md",
+  "upstream/README.md",
+  "upstream/*/README.md",
+  "assets/manifest.md",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+  "2026 Marcus Baw",
+  "2026 Baw Medical Ltd",
+  "2026 Open Health Technology Foundation",
+]
+SPDX-License-Identifier = "CC-BY-SA-4.0"

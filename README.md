@@ -139,4 +139,4 @@ Open an issue to discuss proposed changes before sending a pull request. Changes
 
 ## Licence
 
-Original SAFETY.md material is licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). Upstream NHS, legislation, and other third-party material under `resources/` and `upstream/` keeps its own terms. See [LICENSE.md](./LICENSE.md).
+Original SAFETY.md material is copyright Marcus Baw, Baw Medical Ltd, and the Open Health Technology Foundation, and licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). Upstream NHS, legislation, and other third-party material under `resources/` and `upstream/` keeps its own terms. See [LICENSE.md](./LICENSE.md).
