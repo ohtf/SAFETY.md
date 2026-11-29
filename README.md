@@ -2,6 +2,8 @@
 
 **SAFETY.md** is a repository-native convention for clinical safety documentation in software projects.
 
+Status: draft specification (`2.0.0-draft.2`), in active development and not yet externally reviewed. See the [roadmap](./spec/roadmap.md).
+
 It follows the pattern of familiar root-level files such as `README.md`, `LICENSE`, `SECURITY.md`, `CONTRIBUTING.md`, and `CODE_OF_CONDUCT.md`: put the important project information where developers, reviewers, clinical safety officers, and automated tools can actually find it.
 
 The core principle is:
@@ -33,6 +35,22 @@ Larger projects can keep the other files in `safety/` or `docs/safety/`, with ro
 
 Start from the [`templates/`](./templates/), or let an agent draft them for you ([Getting started with an LLM](#getting-started-with-an-llm)). The full rules are in the [specification](./spec/specification.md).
 
+## Getting started with an LLM
+
+**Fastest route:** open your software project in an AI coding agent and ask it to clone this repository, then run the project installer against the currently open project. The installer adds user-invoked skills plus a `.safety-md/` bundle that works even when the agent cannot discover skills.
+
+```sh
+git clone https://github.com/pacharanero/SAFETY.md.git
+cd SAFETY.md
+sh scripts/embed-in-project.sh --project "/absolute/path/to/your/project"
+```
+
+Windows PowerShell: `.\scripts\embed-in-project.ps1 -Project "C:\path\to\your\project"`
+
+Then reopen the project and explicitly invoke `safety-md-router` or `safety-md-csmf`. If no skills appear, tell the agent: **“Read `.safety-md/START-HERE.md` and follow it.”** Treat generated files as drafts: unknowns stay `[PENDING]`, and the LLM must not invent evidence, approval, compliance, risk acceptance, or CSO sign-off.
+
+For clone/download instructions, a copy-and-paste setup prompt, Windows help, verification, updates, and the first safety session, see **[Getting started with SAFETY.md and an LLM](./docs/getting-started-with-llms.md)**.
+
 ## Aim
 
 SAFETY.md is intended to make clinical safety documentation easier to do well, not easier to evade.
@@ -56,22 +74,6 @@ SAFETY.md is an implementation and evidence pattern for doing the required work 
 - [Regulate the risk, not the repository](./docs/regulate-the-risk-not-the-repository.md) examines the medical-device health institution exemption, its relationship with DCB0129 and DCB0160, the available incident evidence, and the case for a governed community pathway for reusable open-source medical-device software.
 - [Finding hidden clinical spreadsheet incidents](./docs/foi-clinical-spreadsheet-incidents.md) proposes a reproducible Freedom of Information protocol for testing how often spreadsheets and locally developed calculation tools appear in recorded patient-safety incidents.
 
-## Getting started with an LLM
-
-**Fastest route:** open your software project in an AI coding agent and ask it to clone this repository, then run the project installer against the currently open project. The installer adds user-invoked skills plus a `.safety-md/` bundle that works even when the agent cannot discover skills.
-
-```sh
-git clone https://github.com/pacharanero/SAFETY.md.git
-cd SAFETY.md
-sh scripts/embed-in-project.sh --project "/absolute/path/to/your/project"
-```
-
-Windows PowerShell: `.\scripts\embed-in-project.ps1 -Project "C:\path\to\your\project"`
-
-Then reopen the project and explicitly invoke `safety-md-router` or `safety-md-csmf`. If no skills appear, tell the agent: **“Read `.safety-md/START-HERE.md` and follow it.”** Treat generated files as drafts: unknowns stay `[PENDING]`, and the LLM must not invent evidence, approval, compliance, risk acceptance, or CSO sign-off.
-
-For clone/download instructions, a copy-and-paste setup prompt, Windows help, verification, updates, and the first safety session, see **[Getting started with SAFETY.md and an LLM](./docs/getting-started-with-llms.md)**.
-
 ## Repository map
 
 | Path | Purpose |
@@ -85,6 +87,8 @@ For clone/download instructions, a copy-and-paste setup prompt, Windows help, ve
 | [`templates/`](./templates/) | First-pass SAFETY.md-native starter templates. |
 | [`legislation/`](./legislation/) | Readable reconstructions and role-specific briefings for relevant legislation. |
 | [`.agents/skills/`](./.agents/skills/) | Executable project-local SAFETY.md skills. All are user-invoked. |
+| [`scripts/`](./scripts/) | Installers that embed the skills and reference bundle into another project. |
+| [`docs/`](./docs/) | Getting-started guide, policy papers, and research protocols. |
 | [`queries.md`](./queries.md) | Open questions requiring human confirmation. |
 
 ## Current upstream focus
@@ -125,18 +129,14 @@ SAFETY.md uses commits, branches, pull requests, reviews, approvals, tags, relea
 
 ## Skills and installation
 
-Executable SAFETY.md skills currently live in [`.agents/skills/`](./.agents/skills/). They are intentionally user-invoked so clinical safety and regulatory workflows only run when the user deliberately chooses them.
+Executable SAFETY.md skills live in [`.agents/skills/`](./.agents/skills/). They are user-invoked, so clinical safety and regulatory workflows only run when the user deliberately chooses them. Install them into a project as shown in [Getting started with an LLM](#getting-started-with-an-llm).
 
-The recommended install embeds project-local skills and a harness-neutral `.safety-md/` reference bundle:
+For personal skills available across projects, use `scripts/install-skills.sh --scope global`. The older `scripts/install-zed-skills.sh` name remains as a compatibility wrapper. [`spec/skills/distribution.md`](./spec/skills/distribution.md) describes the planned path toward native Claude Code, Codex, OpenCode, Gemini, Copilot, and other harness packages.
 
-```sh
-sh scripts/embed-in-project.sh --project "/path/to/project"
-```
+## Contributing
 
-For personal skills available across projects, use `scripts/install-skills.sh --scope global`. The older `scripts/install-zed-skills.sh` name remains as a compatibility wrapper.
+Open an issue to discuss proposed changes before sending a pull request. Changes to required fields or tiering should be discussed with the clinical safety community first.
 
-See the [getting-started guide](./docs/getting-started-with-llms.md) for exact instructions and [`spec/skills/distribution.md`](./spec/skills/distribution.md) for the planned path toward native Claude Code, Codex, OpenCode, Gemini, Copilot, and other harness packages.
+## Licence
 
-## Status
-
-Draft / active development.
+Original SAFETY.md material is licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). Upstream NHS, legislation, and other third-party material under `resources/` and `upstream/` keeps its own terms. See [LICENSE.md](./LICENSE.md).
