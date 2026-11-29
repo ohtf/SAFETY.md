@@ -1,4 +1,4 @@
-# Safety Case - [PROJECT]
+# Safety case - [PROJECT]
 
 > Status: draft template. This safety case is not approved until the relevant evidence, review, and CSO sign-off are complete.
 

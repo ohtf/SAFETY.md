@@ -1,4 +1,4 @@
-# Clinical Safety - [Product Name]
+# Clinical safety - [Product Name]
 
 | Field | Value |
 |---|---|
@@ -50,17 +50,17 @@ This product's clinical risk management is intended to meet [DCB0129](https://di
 
 ## Clinical Risk Management System
 
-### Document Management
+### Document management
 
-#### Revision History
+#### Revision history
 
 This document is versioned in Git. The commit history of this repository is the authoritative revision history. Refer to the repository's releases and tags for a history of approved versions.
 
-#### Reviewers and Process
+#### Reviewers and process
 
 This document must be reviewed by the Clinical Safety Officer and any other nominated clinical reviewers. The review mechanism is via Pull Request on GitHub, with opportunity for reviewers to comment on and amend the text before approval.
 
-#### Approvers and Process
+#### Approvers and process
 
 This document must be approved by:
 
@@ -68,7 +68,7 @@ This document must be approved by:
 
 Following satisfactory review, the nominated approver merges the pull request into the main branch. The current approved version is always on the default branch.
 
-#### Related Documents
+#### Related documents
 
 - [DCB0129 standard](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems)
 - [DCB0160 standard](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems)
@@ -128,13 +128,13 @@ If clarification is required as to whether any system falls within scope, this s
 
 **CSCR:** Clinical Safety Case Report
 
-### CRM Governance Arrangements
+### CRM governance arrangements
 
 The responsibility for Healthcare IT CRM within the organisation resides with the Clinical Safety Officer.
 
 Organisational management of Healthcare IT related risks is as per the existing management arrangements specified in the organisation's Risk Management Strategy.
 
-#### Clinical Risk Management Team
+#### Clinical risk management team
 
 **Clinical Safety Officer**
 
@@ -151,17 +151,17 @@ Organisational management of Healthcare IT related risks is as per the existing 
 
 Governance for patient safety within the organisation is provided through the following mechanisms:
 
-#### Clinical Risk Meetings
+#### Clinical risk meetings
 
 [Describe frequency and format of clinical risk review meetings - e.g. quarterly Clinical Safety Review meetings attended by the CSO and relevant clinical and technical staff.]
 
-#### Issue Tracking
+#### Issue tracking
 
 All clinical safety issues are tracked as GitHub Issues in this repository, labelled and linked to the Hazard Log. Issues are reviewed at Clinical Risk Meetings and assigned to responsible owners for resolution.
 
 ---
 
-## Clinical Risk Management Deliverables
+## Clinical risk management deliverables
 
 ### Clinical Risk Management File (this repository)
 
@@ -185,9 +185,9 @@ All clinical safety issues are tracked as GitHub Issues in this repository, labe
 
 ---
 
-## Clinical Risk Management Activities
+## Clinical risk management activities
 
-### Hazard Identification
+### Hazard identification
 
 [Organisation Name] conducts hazard identification workshops to identify potential hazards associated with the deployment and use of this Healthcare IT system. The Clinical Safety Officer is responsible for facilitating such workshops and ensuring attendance from relevant staff. Typically, representatives from the following domains are required:
 
@@ -204,25 +204,25 @@ Where any third-party components are used to support the Healthcare IT system, t
 
 All identified hazards are recorded in the Hazard Log.
 
-### Risk Assessment
+### Risk assessment
 
 [Organisation Name] conducts Healthcare IT system risk assessment in accordance with the Risk Management Strategy. The Hazard Log is updated to capture the risk assessment.
 
 The risk scheme used is [the DCB0129 Implementation Guidance example scheme (Tables 7–10), declared as `risk-scheme: dcb0129-ig-example` in the Hazard Log / describe the organisation's own scheme]. DCB0129 does not prescribe a scheme; the choice and the acceptability criteria below are decisions for [Organisation Name], approved by the CSO.
 
-### Risk Evaluation
+### Risk evaluation
 
 [Organisation Name] conducts Healthcare IT system risk evaluation in accordance with the Risk Management Strategy. The Hazard Log is updated to capture the risk evaluation.
 
 Initial and residual clinical risks are evaluated against these risk acceptability criteria: [state them, e.g. under the example scheme: classes 4–5 unacceptable; class 3 undesirable, acceptable only where further risk reduction is impractical; class 2 acceptable where the cost of further reduction outweighs the benefit or further reduction is impractical; class 1 acceptable].
 
-### Risk Control
+### Risk control
 
 Where the initial risk evaluation is deemed unacceptable, further risk controls will be required. [Organisation Name] manages Healthcare IT system risk in accordance with the Risk Management Strategy.
 
 Details of the risk control measure and evidence of effective implementation are captured in the Hazard Log.
 
-### Deployment and Ongoing Maintenance
+### Deployment and ongoing maintenance
 
 To support clinical safety activities undertaken during any deployment phases, the following documentation is required as part of the overall approval process:
 
@@ -230,15 +230,15 @@ To support clinical safety activities undertaken during any deployment phases, t
 - Hazard Log with all hazards at an acceptable risk level, or with accepted residual risk documented
 - Clinical Safety Case Report signed off by the CSO
 
-### Incident Management
+### Incident management
 
 Clinical Risk Management activities are completed within the corporate risk management strategy. Clinical safety-related incidents are dealt with in a similar manner to other incidents within the organisation.
 
-#### Safety Incident Management Process
+#### Safety incident management process
 
 [Describe the process for reporting and managing clinical safety incidents - e.g. immediate escalation to CSO, incident log created in GitHub Issues, root cause analysis, Hazard Log updated if a new hazard is identified.]
 
-#### Security Incident Management Process
+#### Security incident management process
 
 Security issues may be responsibly disclosed to [[security-email@example.com](mailto:security-email@example.com)] for immediate action. We recognise and respect the essential work of security researchers and will treat contributions with gratitude and appropriate action.
 
@@ -246,7 +246,7 @@ Internally, security issues are treated with the highest priority. Once the acut
 
 ---
 
-## Clinical Safety Competence and Training
+## Clinical safety competence and training
 
 ### Overview
 
@@ -284,13 +284,13 @@ All registered clinicians involved in clinical safety roles shall, as a minimum,
 
 Audits shall be undertaken to ensure that projects are adhering to the defined safety requirements, focusing on the Clinical Safety Team and third-party suppliers.
 
-### Internal Safety Audits
+### Internal safety audits
 
 [Organisation Name] shall undertake regular internal safety audits to ensure that projects are compliant with this Clinical Risk Management System. These audits shall be conducted and recorded in accordance with the internal quality management procedure.
 
 The scope of an internal safety audit will be this Clinical Risk Management System and the documentation supporting it.
 
-### Supplier Audits
+### Supplier audits
 
 [Organisation Name] shall undertake regular third-party supplier audits, as a minimum annually, to ensure compliance with their Clinical Risk Management System. The audit shall focus on the Clinical Risk Management System, the evidence demonstrating its effective operation, and any issues arising from the deployment of the Healthcare IT products and services. The basis for the audit shall be DCB0129.
 
@@ -300,17 +300,17 @@ The scope of an internal safety audit will be this Clinical Risk Management Syst
 
 Security is taken seriously by this project. We comply with the [Data Security and Protection Toolkit (DSPT)](https://digital.nhs.uk/about-nhs-digital/our-work/nhs-digital-data-and-technology-standards/framework/beta---data-security-standards) as part of NHS Digital Data Security Standards.
 
-### Deployment Security
+### Deployment security
 
 To maintain security and safety while enabling agile software development practices, we maintain a DevOps strategy consistent with industry best practice. These practices ensure tight security of the code chain from writing code on individual development machines through to deployment on the live server.
 
-#### Development Machines
+#### Development machines
 
 - Development machines are password-protected and have full-disk encryption
 - Development machines are maintained with the latest operating system patches and security updates
 - All SSH keys are protected by a passphrase
 
-#### Source Control
+#### Source control
 
 - Pushes of new code to the repository are authenticated using SSH keys
 - Git commits are signed using GPG to attest to the identity of the committer
@@ -321,7 +321,7 @@ To maintain security and safety while enabling agile software development practi
 - Security keys are long cryptographic tokens, never made public
 - GitHub Actions authenticate to the cloud platform using these keys to push code from the repository to the deployment target
 
-#### Code Promotion Strategy
+#### Code promotion strategy
 
 - New code is never deployed directly to the `main`/`live` branch
 - Features are developed on `development` or feature branches

@@ -1,4 +1,4 @@
-# Clinical Safety - [PROJECT]
+# Clinical safety - [PROJECT]
 
 > Status: draft template. This file is intended to support evidence of clinical safety work. It is not, by itself, a claim of compliance, approval, or safety.
 

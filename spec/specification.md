@@ -1,4 +1,4 @@
-# SAFETY.md Specification
+# SAFETY.md specification
 
 **Version:** 2.0.0-draft.2
 **Status:** Draft
@@ -36,7 +36,7 @@ It is not intended to circumvent, dilute, or replace applicable regulations, inf
 
 ---
 
-## Design Principles
+## Design principles
 
 - **Plain text, version controlled.** All safety documentation lives as Markdown files in the project repository. The commit history is the audit trail.
 - **Zero external dependencies.** No frameworks, build steps, or separate documentation platforms required. Just Git and files, and whatever Git hosting platform you use (GitHub, GitLab, Bitbucket, etc).
@@ -48,7 +48,7 @@ It is not intended to circumvent, dilute, or replace applicable regulations, inf
 
 ---
 
-## The File Set
+## The file set
 
 SAFETY.md defines four files.
 
@@ -89,7 +89,7 @@ The root anchor document. The front door to your clinical safety documentation -
 **Example:**
 
 ```markdown
-# Clinical Safety - My Health App
+# Clinical safety - My Health App
 
 | Field | Value |
 |---|---|
@@ -271,7 +271,7 @@ Where neither DCB0129 nor DCB0160 applies, record `standard: none` and the reaso
 
 ---
 
-## GitHub Issues Label Schema
+## GitHub Issues label schema
 
 For teams using GitHub Issues as the hazard log, SAFETY.md defines a standard label schema. The names below assume the `dcb0129-ig-example` risk scheme; a project using its own scheme should use its own category names with the same numbering direction (higher means more), and declare the scheme in `HAZARD-LOG.md`.
 

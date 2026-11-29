@@ -1,4 +1,4 @@
-# SAFETY.md Roadmap
+# SAFETY.md roadmap
 
 Legend: [x] done, [~] in progress, [ ] not started. Each item has a stable code (`R12`) for use in prompts, commits, PRs and queries, e.g. `complete R12`. Codes are never renumbered or reused; new items take the next unused number.
 
