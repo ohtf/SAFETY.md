@@ -20,7 +20,7 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 - Keep DCB0129 (manufacturer) and DCB0160 (deployer) responsibilities distinct.
 - Statements about DCB0129, DCB0160, DTAC, legislation, or medical-device regulation must be checked against the primary source in `upstream/`, `resources/`, `legislation/`, or the publisher's current page, and cited by requirement or question number. Do not rely on memory.
 - `resources/` holds upstream source files and `upstream/` holds renderings of them. Do not edit their substance; record provenance in the folder manifests.
-- When a required field, field meaning, or the hazard-log schema changes, bump the draft revision in `spec/specification.md`, record it in `spec/CHANGELOG.md`, and update `templates/`, the root example `SAFETY.md`, and any affected skill in the same change.
+- When a required field, field meaning, or the hazard-log schema changes, bump the draft revision in `spec/specification.md`, record it in `spec/CHANGELOG.md`, and update `templates/`, `examples/`, and any affected skill in the same change.
 - Skills under `.agents/skills/` stay user-invoked (`disable-model-invocation: true`).
 
 ## Workflow and validation
@@ -41,7 +41,7 @@ There is no build, test suite, or CI. Before committing:
 ## Documented exceptions to house style
 
 - `scripts/` holds user-facing installers that public instructions tell people to run, not repeated development processes, so it is not renamed to `s/`.
-- The root `SAFETY.md` is an example file for the template set, not a safety file for this repository. This repository is documentation and tooling, not a Health IT System.
+- This repository has no root `SAFETY.md` of its own: it is documentation and tooling, not a Health IT System. The example file lives in `examples/`.
 - `queries.md` lives at the root rather than in `spec/` because many files link to it.
 
 ## Approval required

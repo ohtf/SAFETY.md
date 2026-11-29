@@ -79,7 +79,7 @@ SAFETY.md is an implementation and evidence pattern for doing the required work 
 | Path | Purpose |
 |---|---|
 | [`spec/`](./spec/) | Draft SAFETY.md specification, mappings, and design notes. |
-| [`SAFETY.md`](./SAFETY.md) | Example/template root safety file. |
+| [`examples/`](./examples/) | Illustrative filled-out SAFETY.md files. |
 | [`spec/roadmap.md`](./spec/roadmap.md) | Current roadmap and work plan. |
 | [`GLOSSARY.md`](./GLOSSARY.md) | Shared terminology for clinical safety, SAFETY.md, and related legislation. |
 | [`resources/`](./resources/) | Upstream source files, manifests, checksums, and provenance. |
