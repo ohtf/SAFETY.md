@@ -16,7 +16,6 @@ path = [
   "docs/**",
   "examples/**",
   "legislation/**",
-  "scripts/**",
   "spec/**",
   "templates/**",
   "resources/*/manifest.md",

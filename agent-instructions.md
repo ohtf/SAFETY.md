@@ -29,7 +29,7 @@ There is no build, test suite, or CI. Before committing:
 
 - Check that YAML frontmatter you touched still parses, for example `python3 -I -c "import yaml,sys; yaml.safe_load(open(sys.argv[1]).read().split('---')[1])" templates/HAZARD-LOG.md`.
 - If you changed `scripts/`, `templates/`, `spec/`, or skills, run `sh scripts/embed-in-project.sh --project "$(mktemp -d)"` and check the output.
-- Run `reuse lint`. The only files it should report are upstream material under `resources/` and `upstream/`, and `assets/risk-matrix.png`, until their licences are confirmed. New original files must fall under a `REUSE.toml` annotation.
+- Run `reuse lint`. The only files it should report are upstream material under `resources/` and `upstream/`, and `assets/risk-matrix.png`, until their licences are confirmed. New original files must fall under a `REUSE.toml` annotation. New scripts are MIT and carry the same SPDX header as the existing ones in `scripts/`.
 - Follow house-style `writing.md`: no hard-wrapping, hyphens not emdashes, sentence-case headings, British English.
 
 ## Git workflow

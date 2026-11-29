@@ -4,13 +4,17 @@ This repository contains several different categories of material. Do not assume
 
 ## Original SAFETY.md project material
 
-Unless otherwise stated, original SAFETY.md specification text, commentary, mappings, glossary text, roadmap text, readable reconstructions, examples, templates, skills, installer scripts, and other original material authored for this project are:
+Unless otherwise stated, original SAFETY.md specification text, commentary, mappings, glossary text, roadmap text, readable reconstructions, examples, templates, skills, and other original material authored for this project are:
 
 Copyright 2026 Marcus Baw, Baw Medical Ltd, and the Open Health Technology Foundation
 
 and licensed under:
 
 **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**. The full text is in [`LICENSES/CC-BY-SA-4.0.txt`](./LICENSES/CC-BY-SA-4.0.txt), and [`REUSE.toml`](./REUSE.toml) records which files it covers.
+
+## Scripts
+
+Scripts written for this project, such as the installers in [`scripts/`](./scripts/), are licensed under the **MIT License** so they can be reused and adapted without obligations on downstream work. Each script carries an SPDX header, and the full text is in [`LICENSES/MIT.txt`](./LICENSES/MIT.txt).
 
 Commercial reuse is allowed and encouraged, but attribution is required and adapted material must be shared under compatible terms.
 

@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-FileCopyrightText: 2026 Baw Medical Ltd
+# SPDX-FileCopyrightText: 2026 Open Health Technology Foundation
+# SPDX-License-Identifier: MIT
 param(
     [Parameter(Mandatory = $true)]
     [string]$Project,
