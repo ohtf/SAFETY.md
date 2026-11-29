@@ -117,3 +117,14 @@ Goal: make the repository safe and clear for public reuse.
   - [ ] skill pack version;
   - [ ] template/schema version.
 - [ ] Prepare an initial tagged release once Stage 1–4 have enough review evidence.
+
+## Stage 7 — research: QMS and the path to medical-device regulation
+
+Goal: understand what a SAFETY.md user would need beyond DCB0129/DCB0160 if they go on to place software on the market as a medical device under UK MDR / EU MDR, and how SAFETY.md can make that step easier without claiming to replace a quality management system (QMS). Prompted by a webinar on QMS setups, including GitHub-based ones.
+
+- [ ] ISO 13485 (medical-device QMS): find out what certification involves and how a Git/GitHub-based QMS can meet it. Work out how SAFETY.md files, history and evidence could feed an ISO 13485 QMS, and write guidance for users who want to go as far as MDR.
+- [ ] Scarlet Comply: find out what it is (believed to be a QMS product or service), what it offers, and whether it is relevant to SAFETY.md users.
+- [ ] IEC 62304 (medical-device software lifecycle processes): find out what the processes are, including software safety classification, and how they map onto SAFETY.md and ordinary Git workflows. Consider a crosswalk under `spec/mappings/`.
+- [ ] BSI: confirm its role (believed to be ISO 13485 certification and UK Approved Body / EU Notified Body conformity assessment) and what a SAFETY.md user would need to present to it.
+- [ ] OpenRegulatory: review its free QMS templates, their licence, and whether SAFETY.md should link to them, align with them, or avoid duplicating them.
+- [ ] IPEM: review its Creative Commons licensed templates, confirm the licence and its compatibility with CC-BY-SA-4.0, and decide whether to reference or reuse them.
